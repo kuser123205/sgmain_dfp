@@ -1,6 +1,6 @@
 # sgmain 算法&指纹
 Android设备指纹研究 设备环境风险检测 sgmainso x-mini-wua x-sign   
-模型好像分析不出来了，一直在说废话。有没有技术大佬一起研究呀 t.me/hookstudy  
+模型还挺厉害的，能分析出个大概，有没有技术大佬一起研究呀 t.me/hookstudy  
 ## 分析对象
 
 这次分析的对象是淘宝客户端里的 mtop.alibaba.cro.umid.reped 接口，也就是 repEd.json 对应的设备指纹上报链路。抓到的同类流量里还混有不少诊断报文，真正属于目标接口的加密请求并不多，所以分析前要先按请求特征筛选样本。
